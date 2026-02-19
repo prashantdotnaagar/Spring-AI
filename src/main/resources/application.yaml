@@ -9,3 +9,6 @@ spring:
         options:
           model: phi3
           temperature: 0.0
+      embedding:
+        options:
+          model: mxbai-embed-large
