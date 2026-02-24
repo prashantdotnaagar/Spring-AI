@@ -1,6 +1,9 @@
 spring:
   application:
     name: ask-service
+  jpa:
+    hibernate:
+      ddl-auto: update
 
   ai:
     ollama:
@@ -12,3 +15,7 @@ spring:
       embedding:
         options:
           model: mxbai-embed-large
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vector_db
+    username: myuser
+    password: mypassword
